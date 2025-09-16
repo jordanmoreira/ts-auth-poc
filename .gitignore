@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# compiled
+dist/
+build/
+
+# environment
+.env
+
+# system
+.DS_Store
+*.log
